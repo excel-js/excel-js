@@ -23,7 +23,7 @@
     "prepublishOnly": "bun run build"
   },
   "devDependencies": {
-    "iconv-lite": "0.7.3",
+    "iconv-lite": "0.7.4",
     "nano-stream-buffers": "0.1.0",
     "tsdown": "0.23.13"
   },
